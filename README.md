@@ -1,3 +1,5 @@
+![Illustration: a surface learned by boosted trees](assets/banner.jpg)
+
 # Purchase prediction
 
 **1st place, DSBA Kaggle competition, CentraleSupélec × ESSEC, 2025.**
@@ -20,6 +22,8 @@ Will an e-commerce session end in a purchase? The score is the F1 on the purchas
 * **Stability.** Every model is trained with 25 random seeds and the predictions are averaged.
 
 Campaign and time features helped most: +0.035 F1 in our ablation.
+
+![Validation F1 rises from 0.721 to 0.802 as features are added](assets/kaggle.png)
 
 ## Limits
 
