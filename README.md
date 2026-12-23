@@ -2,7 +2,7 @@
 
 # Purchase prediction
 
-**1st place, DSBA Kaggle competition, CentraleSupélec × ESSEC, 2025.**
+**1st place, DSBA Kaggle competition, CentraleSupélec, 2025.**
 Team Meowchine Learning: Mizaan-Abbas Katchera, Nawfel Bouazza, Jean Truding, Timothée Pommier
 
 [Report (PDF)](report/report.pdf) · [Code](purchase_prediction.py)
